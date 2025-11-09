@@ -1,0 +1,20 @@
+﻿@model MVC_CRUD.Models.Item
+@{
+    ViewBag.Title = "update";
+}
+
+<h2>update</h2>
+
+<form method="post">
+
+    <label>Id: </label>
+    <input value=@Model.Id name="Id" /> 
+
+    <label>Name: </label>
+    <input type="text" name="Name" value=@Model.Name />
+    <br />
+    <label>Price: </label>
+    <input type="text" name="Price" value=@Model.Price />
+
+    <button type="submit">Update</button>
+</form>
